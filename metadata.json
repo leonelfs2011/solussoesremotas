@@ -1,0 +1,7 @@
+{
+  "name": " Soluções Remotas versão final",
+  "description": "Plataforma profissional de suporte técnico remoto, oferecendo soluções de TI, manutenção e treinamento com design moderno e fórum de comunidade.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
